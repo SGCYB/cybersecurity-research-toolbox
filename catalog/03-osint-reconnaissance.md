@@ -2,7 +2,7 @@
 
 [Back to the main catalog](../README.md)
 
-**123 resources**
+**124 resources**
 
 ## External Asset Discovery
 
@@ -137,6 +137,7 @@
 - [SecurityTrails](<https://securitytrails.com/>) - DNS WHOIS domain and IP history with account tiers
 - [Shodan](<https://www.shodan.io/>) - Internet-connected service and banner search
 - [TinEye](<https://tineye.com/>) - Reverse image search and match discovery
+- [UserSearch](<https://usersearch.com/>) - Professional username, email and phone research across public and premium data in one platform; some username searches need no account, full access requires an approved professional account (18+), and premium data is paid
 - [Wayback Machine](<https://web.archive.org/>) - Historical web captures and archive discovery
 - [WiGLE](<https://wigle.net/>) - Crowdsourced Wi-Fi and Bluetooth observations with API terms
 - [Yandex Images](<https://yandex.com/images/>) - Image search and reverse-image matching
