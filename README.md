@@ -6,7 +6,7 @@ A exhaustive and curated directory of open-source tools and public resources for
 
 1. [Security Workstations and Distributions](catalog/01-security-workstations.md) - 24 resources
 2. [Network Security and Traffic Analysis](catalog/02-network-security.md) - 51 resources
-3. [OSINT and External Reconnaissance](catalog/03-osint-reconnaissance.md) - 123 resources
+3. [OSINT and External Reconnaissance](catalog/03-osint-reconnaissance.md) - 124 resources
 4. [Vulnerability Assessment and Security Testing](catalog/04-vulnerability-assessment.md) - 43 resources
 5. [Identity and Access Security](catalog/05-identity-access.md) - 20 resources
 6. [Digital Forensics and Incident Response](catalog/06-dfir.md) - 293 resources
@@ -23,7 +23,7 @@ A exhaustive and curated directory of open-source tools and public resources for
 
 ## About the catalog
 
-The catalog currently contains **1,095 resources** organized into **16 broad use cases** and more focused technical subcategories. Each listing provides a project name, primary upstream link, and short description.
+The catalog currently contains **1,096 resources** organized into **16 broad use cases** and more focused technical subcategories. Each listing provides a project name, primary upstream link, and short description.
 
 
 ## Responsible use
